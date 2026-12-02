@@ -1,0 +1,6 @@
+{
+  "name": "Notula — Ringkasan Rekaman Rapat",
+  "description": "Aplikasi perangkum rekaman rapat berdurasi panjang hingga 3 jam dalam bahasa Indonesia dengan pembagian bab topik, poin pembahasan, istilah penting, dan kesimpulan utama.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
